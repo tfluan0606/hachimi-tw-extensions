@@ -15,7 +15,8 @@
   （http://127.0.0.1:8770，每次開遊戲只開一次；不小心關掉可以自己再開這個網址）。
 - 不想自動開網頁：用記事本打開遊戲資料夾裡的 island_live.json，把 "open_on_training": true 改成 false。
 - 只有本機看得到，不會連到外部。關遊戲時助手會一起結束。
-- 育成完成時會自動打包紀錄：%LOCALAPPDATA%\island_live\live\exports\*.zip（玩家編號、session、裝置、IP 都已移除）。
+- 預設不留育成紀錄。想留的話在網頁「設定」勾「保留每場育成紀錄」，之後每場育成完成會打包到
+  %LOCALAPPDATA%\island_live\live\exports\*.zip（玩家編號、session、裝置、IP 都已移除）。
 
 移除
 - 刪掉遊戲資料夾裡的 island_live.dll、island_helper.exe、island_live.json，
