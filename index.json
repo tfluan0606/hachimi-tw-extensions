@@ -1,17 +1,17 @@
 {
  "modules": {
   "island_live": {
-   "version": "0.1.5",
+   "version": "0.1.6",
    "plugin_api": 1,
-   "notes": "內部調整",
+   "notes": "安裝修正：Hachimi 還沒有設定檔時出現錯誤",
    "files": {
     "island_live.dll": {
-     "url": "https://raw.githubusercontent.com/tfluan0606/hachimi-tw-extensions/island_live-v0.1.5/island_live/island_live.dll",
+     "url": "https://raw.githubusercontent.com/tfluan0606/hachimi-tw-extensions/island_live-v0.1.6/island_live/island_live.dll",
      "blake3": "ada61665266627e71819491e85e10b940b6c133449e58f8d654324b5c4bafc04"
     },
     "island_helper.exe": {
-     "url": "https://raw.githubusercontent.com/tfluan0606/hachimi-tw-extensions/island_live-v0.1.5/island_live/island_helper.exe",
-     "blake3": "d2089a3ec5cda7a08112163ca896ba91030e3497a65ff66643eb904ba33fc380"
+     "url": "https://raw.githubusercontent.com/tfluan0606/hachimi-tw-extensions/island_live-v0.1.6/island_live/island_helper.exe",
+     "blake3": "5ec2695dfc68f1ba4c3a21ec93d7538ad2dd1264ff782488c5b63b8f04965bb3"
     }
    }
   }
