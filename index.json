@@ -1,17 +1,17 @@
 {
  "modules": {
   "island_live": {
-   "version": "0.1.4",
+   "version": "0.1.5",
    "plugin_api": 1,
-   "notes": "訓練模型更新（幹勁、訓練失敗、出賽挑場、外出保留）、建設計畫可在遊戲內代選、育成紀錄改為預設不保留",
+   "notes": "內部調整",
    "files": {
     "island_live.dll": {
-     "url": "https://raw.githubusercontent.com/tfluan0606/hachimi-tw-extensions/island_live-v0.1.4/island_live/island_live.dll",
+     "url": "https://raw.githubusercontent.com/tfluan0606/hachimi-tw-extensions/island_live-v0.1.5/island_live/island_live.dll",
      "blake3": "ada61665266627e71819491e85e10b940b6c133449e58f8d654324b5c4bafc04"
     },
     "island_helper.exe": {
-     "url": "https://raw.githubusercontent.com/tfluan0606/hachimi-tw-extensions/island_live-v0.1.4/island_live/island_helper.exe",
-     "blake3": "71f089556d49b8e3b3e18849045340225c7f47a82f428536ebbb1a7043e353c4"
+     "url": "https://raw.githubusercontent.com/tfluan0606/hachimi-tw-extensions/island_live-v0.1.5/island_live/island_helper.exe",
+     "blake3": "d2089a3ec5cda7a08112163ca896ba91030e3497a65ff66643eb904ba33fc380"
     }
    }
   }
